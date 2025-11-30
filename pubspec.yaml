@@ -1,0 +1,62 @@
+name: my_first_project
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.0
+  shared_preferences: ^2.3.2
+
+
+
+# -----------------------------------------------------------
+# 🚀 APP ICON CONFIGURATION (flutter_launcher_icons)
+# -----------------------------------------------------------
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/splash.png
+  min_sdk_android: 21
+
+
+# -----------------------------------------------------------
+# 🚀 SPLASH SCREEN CONFIGURATION (flutter_native_splash)
+# -----------------------------------------------------------
+flutter_native_splash:
+  color: "#ffffff"                         # Splash background color
+  image: assets/images/logo.png     # Main splash image
+  android: true
+  ios: true
+
+  # ✅ Required for Android 12+
+  android_12:
+    image: assets/images/logo.png
+    icon_background_color: "#ffffff"
+
+  # Optional settings
+  android_gravity: center
+  ios_content_mode: center
+
+
+# -----------------------------------------------------------
+# 🚀 FLUTTER SETTINGS + ASSETS
+# -----------------------------------------------------------
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
